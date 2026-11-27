@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real Deal Finder — Black Friday 2026</title>
+<meta name="description" content="12 real Black Friday and Cyber Monday 2026 deals, each price-checked on 27 Nov 2026 with a verified real-deal signal. Search and filter by category, store and discount.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="kicker">Black Friday &middot; 27 Nov &ndash; Cyber Monday &middot; 30 Nov 2026</p>
+  <h1>Real Deal Finder</h1>
+  <p class="tagline">Every deal on this page is a real one: a live store price, the store&rsquo;s own regular price, and the time we checked it. No inflated &ldquo;was&rdquo; prices, no guesses.</p>
+  <div class="stats">
+    <div class="stat"><strong id="stat-deals">&ndash;</strong><span>deals checked</span></div>
+    <div class="stat"><strong id="stat-saved">&ndash;</strong><span>total savings</span></div>
+    <div class="stat"><strong id="stat-best">&ndash;</strong><span>deepest cut</span></div>
+    <div class="stat"><strong id="stat-stores">&ndash;</strong><span>stores</span></div>
+  </div>
+</header>
+
+<main>
+  <section id="detail-view" hidden></section>
+
+  <section id="list-view">
+    <div class="controls">
+      <label class="search-label">Search deals
+        <input id="search" type="search" placeholder="Try &ldquo;headphones&rdquo;, &ldquo;TV&rdquo;, &ldquo;LEGO&rdquo;&hellip;" autocomplete="off">
+      </label>
+      <div class="control-row">
+        <label>Category
+          <span id="cat-chips" class="chips"></span>
+        </label>
+      </div>
+      <div class="control-row">
+        <label>Store
+          <span id="store-chips" class="chips"></span>
+        </label>
+      </div>
+      <div class="control-row selects">
+        <label>Minimum discount
+          <select id="min-off">
+            <option value="0">Any discount</option>
+            <option value="25">25% off or more</option>
+            <option value="40">40% off or more</option>
+            <option value="50">50% off or more</option>
+          </select>
+        </label>
+        <label>Sort by
+          <select id="sort">
+            <option value="biggest">Biggest % off</option>
+            <option value="saving">Biggest $ saving</option>
+            <option value="price-low">Price: low to high</option>
+            <option value="price-high">Price: high to low</option>
+          </select>
+        </label>
+        <button id="clear" type="button">Clear filters</button>
+      </div>
+    </div>
+
+    <p id="count" class="count"></p>
+    <div id="grid" class="grid"></div>
+
+    <section class="method">
+      <h2>How we tell a real deal from a fake one</h2>
+      <p>Many Black Friday &ldquo;discounts&rdquo; are measured against a price the store never charged. We only list a deal when we can check three things:</p>
+      <ol>
+        <li><strong>The sale price</strong> &mdash; the price on the store&rsquo;s own listing when we checked.</li>
+        <li><strong>The regular price</strong> &mdash; the store&rsquo;s own strikethrough or list price for the same item, or the maker&rsquo;s list price.</li>
+        <li><strong>The check time</strong> &mdash; stamped on every card, so you can see how fresh the price is.</li>
+      </ol>
+      <ul id="verdict-rules"></ul>
+      <p id="checked-note" class="checked-note"></p>
+      <p class="fine">This site works fully offline: all deals, search and filters run in your browser with no network requests. Store links open the store&rsquo;s site; prices there are final.</p>
+    </section>
+  </section>
+</main>
+
+<footer>
+  <p>Real Deal Finder &middot; Black Friday 2026 &middot; Built for make.fun&rsquo;s &ldquo;Build the best real Black Friday deal finder&rdquo; bounty.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
