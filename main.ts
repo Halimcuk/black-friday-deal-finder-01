@@ -27,6 +27,10 @@ for (const entry of readdirSync(out)) {
   rmSync(join(out, entry), { recursive: true, force: true });
 }
 
+if (!existsSync(join(here, "app"))) {
+  throw new Error("app/ directory is missing next to main.ts; cannot build the site");
+}
+
 cpSync(join(here, "app"), join(out, "app"), { recursive: true });
 if (existsSync(join(here, "screenshots"))) {
   cpSync(join(here, "screenshots"), join(out, "screenshots"), { recursive: true });
